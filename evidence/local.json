@@ -1,0 +1,437 @@
+{
+  "network": "local-only FHEVM mock 31337",
+  "results": [
+    {
+      "cap": 1000,
+      "missing": false,
+      "days": 30,
+      "reads": [
+        {
+          "refund": 1060,
+          "total": 940,
+          "current": 1060,
+          "role": 0
+        },
+        {
+          "amount": 420,
+          "role": 1
+        },
+        {
+          "amount": 300,
+          "role": 2
+        },
+        {
+          "amount": 220,
+          "role": 3
+        },
+        {
+          "role": 4,
+          "days": 30
+        },
+        {
+          "role": 5,
+          "denied": true
+        }
+      ],
+      "terms": {
+        "version": 1,
+        "film": "Afterglow • CUT 07",
+        "sha256": "0x1f3121dde371c0907fe5d7a73d97ae6dc07f2ced367d55397399f7f21279693f",
+        "territory": "Japan",
+        "platform": "Instagram Reels",
+        "usage": "Paid social, no edits, non-exclusive",
+        "tiersInDays": [
+          90,
+          30
+        ],
+        "validFrom": "settlement timestamp UTC",
+        "asset": "cCUT TEST ONLY",
+        "roles": [
+          "Picture",
+          "Score",
+          "Talent"
+        ],
+        "team": [
+          "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+        ],
+        "brand": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+        "expiry": 1797584788
+      },
+      "proof": {
+        "receipts": [
+          {
+            "step": "deploy",
+            "hash": "0x51cb25bd9e6cffc074cb5768d3e3fd21b068612fe3c8a52f506759fbc78eee9a",
+            "block": 4,
+            "status": 1
+          },
+          {
+            "step": "lock",
+            "hash": "0x1837820e1d70e1be84515ddc66ded7495463401aed215acead4296add15fda3c",
+            "block": 5,
+            "status": 1
+          },
+          {
+            "step": "sign 0",
+            "hash": "0xa268985760093ebe6031cd1bdfaff6e7150a42072bd9784b3f835b566724438a",
+            "block": 6,
+            "status": 1
+          },
+          {
+            "step": "sign 1",
+            "hash": "0x0a2a8bed7db14288b9b184988fcad6485f6ade92f88d06b0472cf21bd7a33c3d",
+            "block": 7,
+            "status": 1
+          },
+          {
+            "step": "sign 2",
+            "hash": "0x7f94adb4863ba4abe85668a5e1987436ec3d5ebaad217f554ef4eb87907d8e02",
+            "block": 8,
+            "status": 1
+          },
+          {
+            "step": "settle",
+            "hash": "0x9351b5824a443c15c7e765e9ee07cd1ec9df33eddd5725b262e4cff744a61050",
+            "block": 9,
+            "status": 1
+          },
+          {
+            "step": "share",
+            "hash": "0x1330266ffa632c65f262a124d53cd1163180007c484f27a4e5bbf186e01a616c",
+            "block": 10,
+            "status": 1
+          }
+        ],
+        "valid": true,
+        "order": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+        "at": 1797581188,
+        "mask": 7,
+        "hash": "0xad73d301e32ae8d77fe4cb57dbbaba96c3f80be612657a426198c1847210fc0a",
+        "chain": "Local Hardhat • FHEVM mock"
+      }
+    },
+    {
+      "cap": 1400,
+      "missing": false,
+      "days": 90,
+      "reads": [
+        {
+          "refund": 680,
+          "total": 1320,
+          "current": 680,
+          "role": 0
+        },
+        {
+          "amount": 600,
+          "role": 1
+        },
+        {
+          "amount": 420,
+          "role": 2
+        },
+        {
+          "amount": 300,
+          "role": 3
+        },
+        {
+          "role": 4,
+          "days": 90
+        },
+        {
+          "role": 5,
+          "denied": true
+        }
+      ],
+      "terms": {
+        "version": 1,
+        "film": "Afterglow • CUT 07",
+        "sha256": "0x1f3121dde371c0907fe5d7a73d97ae6dc07f2ced367d55397399f7f21279693f",
+        "territory": "Japan",
+        "platform": "Instagram Reels",
+        "usage": "Paid social, no edits, non-exclusive",
+        "tiersInDays": [
+          90,
+          30
+        ],
+        "validFrom": "settlement timestamp UTC",
+        "asset": "cCUT TEST ONLY",
+        "roles": [
+          "Picture",
+          "Score",
+          "Talent"
+        ],
+        "team": [
+          "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+        ],
+        "brand": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+        "expiry": 1797584788
+      },
+      "proof": {
+        "receipts": [
+          {
+            "step": "deploy",
+            "hash": "0xca5147c314ece92aaf5ed48dc752d30314e8e64a4e861e5a0418e9fa07ed7d96",
+            "block": 11,
+            "status": 1
+          },
+          {
+            "step": "lock",
+            "hash": "0xbbc93ff12b05f953bd45b763855202414326e6d212b337d0984169ba3b75d381",
+            "block": 12,
+            "status": 1
+          },
+          {
+            "step": "sign 0",
+            "hash": "0xd15ad7c3a898ebcc4945cefcbc6d33ca73f97bdd6d63e3d188d38260d21da0b5",
+            "block": 13,
+            "status": 1
+          },
+          {
+            "step": "sign 1",
+            "hash": "0xa96c658b6bc2801dcc44174ed09a5d8a08ef2d310feda7a0e3d2e93c13486b7c",
+            "block": 14,
+            "status": 1
+          },
+          {
+            "step": "sign 2",
+            "hash": "0x75b9de9d1eb6decac461fe59b15794e820bc5c0a1dd90c31957c1ba477a194ed",
+            "block": 15,
+            "status": 1
+          },
+          {
+            "step": "settle",
+            "hash": "0x57a1fae86cb4b9f333a77675a95e89d9e2911f631dc2e028368c5dad3b26b2ea",
+            "block": 16,
+            "status": 1
+          },
+          {
+            "step": "share",
+            "hash": "0x4d5f8d987b81e903abf02e6b8139b54afc13ef2fe100745e6fb3b46e998700e0",
+            "block": 17,
+            "status": 1
+          }
+        ],
+        "valid": true,
+        "order": "0x5FC8d32690cc91D4c39d9d3abcBD16989F875707",
+        "at": 1797581188,
+        "mask": 7,
+        "hash": "0xad73d301e32ae8d77fe4cb57dbbaba96c3f80be612657a426198c1847210fc0a",
+        "chain": "Local Hardhat • FHEVM mock"
+      }
+    },
+    {
+      "cap": 939,
+      "missing": false,
+      "days": 0,
+      "reads": [
+        {
+          "refund": 2000,
+          "total": 0,
+          "current": 2000,
+          "role": 0
+        },
+        {
+          "amount": 0,
+          "role": 1
+        },
+        {
+          "amount": 0,
+          "role": 2
+        },
+        {
+          "amount": 0,
+          "role": 3
+        },
+        {
+          "role": 4,
+          "days": 0
+        },
+        {
+          "role": 5,
+          "denied": true
+        }
+      ],
+      "terms": {
+        "version": 1,
+        "film": "Afterglow • CUT 07",
+        "sha256": "0x1f3121dde371c0907fe5d7a73d97ae6dc07f2ced367d55397399f7f21279693f",
+        "territory": "Japan",
+        "platform": "Instagram Reels",
+        "usage": "Paid social, no edits, non-exclusive",
+        "tiersInDays": [
+          90,
+          30
+        ],
+        "validFrom": "settlement timestamp UTC",
+        "asset": "cCUT TEST ONLY",
+        "roles": [
+          "Picture",
+          "Score",
+          "Talent"
+        ],
+        "team": [
+          "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+        ],
+        "brand": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+        "expiry": 1797584788
+      },
+      "proof": {
+        "receipts": [
+          {
+            "step": "deploy",
+            "hash": "0x152a45be4c3dc7f9031dcb50c0c7177350e1bcabcaeda95b7601a11986f3f999",
+            "block": 18,
+            "status": 1
+          },
+          {
+            "step": "lock",
+            "hash": "0x6e0acd54dece52a5d05e48746e9e4ba622a879f58a6eb98e4404af6bfad5235d",
+            "block": 19,
+            "status": 1
+          },
+          {
+            "step": "sign 0",
+            "hash": "0x8938a93df226c2d9a28e15e331575538a4537de6e7e461e76db3b4e349d8d130",
+            "block": 20,
+            "status": 1
+          },
+          {
+            "step": "sign 1",
+            "hash": "0x91aab966c138f1e5ea196f99159b74c09eeab6c93f8c6ecc094209c4c195969b",
+            "block": 21,
+            "status": 1
+          },
+          {
+            "step": "sign 2",
+            "hash": "0x7d78d26b0743024e0e3a8465dad17ed129a3e831f1dc0badab3d2928f707a248",
+            "block": 22,
+            "status": 1
+          },
+          {
+            "step": "settle",
+            "hash": "0xc699fc0d8bdf1c906cb9e8de1ca0a4e0b58c993fb0b4643977195c7273026221",
+            "block": 23,
+            "status": 1
+          },
+          {
+            "step": "share",
+            "hash": "0xd2847f5ae4de19351bdd5a75aa9c97d7730f4f187cf2a3569e544f2479a33335",
+            "block": 24,
+            "status": 1
+          }
+        ],
+        "valid": true,
+        "order": "0x8A791620dd6260079BF849Dc5567aDC3F2FdC318",
+        "at": 1797581188,
+        "mask": 7,
+        "hash": "0xad73d301e32ae8d77fe4cb57dbbaba96c3f80be612657a426198c1847210fc0a",
+        "chain": "Local Hardhat • FHEVM mock"
+      }
+    },
+    {
+      "cap": 1400,
+      "missing": true,
+      "days": 0,
+      "reads": [
+        {
+          "refund": 2000,
+          "total": 0,
+          "current": 2000,
+          "role": 0
+        },
+        {
+          "amount": 0,
+          "role": 1
+        },
+        {
+          "amount": 0,
+          "role": 2
+        },
+        {
+          "amount": 0,
+          "role": 3
+        },
+        {
+          "role": 4,
+          "days": 0
+        },
+        {
+          "role": 5,
+          "denied": null
+        }
+      ],
+      "terms": {
+        "version": 1,
+        "film": "Afterglow • CUT 07",
+        "sha256": "0x1f3121dde371c0907fe5d7a73d97ae6dc07f2ced367d55397399f7f21279693f",
+        "territory": "Japan",
+        "platform": "Instagram Reels",
+        "usage": "Paid social, no edits, non-exclusive",
+        "tiersInDays": [
+          90,
+          30
+        ],
+        "validFrom": "settlement timestamp UTC",
+        "asset": "cCUT TEST ONLY",
+        "roles": [
+          "Picture",
+          "Score",
+          "Talent"
+        ],
+        "team": [
+          "0x70997970C51812dc3A010C7d01b50e0d17dc79C8",
+          "0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC",
+          "0x90F79bf6EB2c4f870365E785982E1f101E93b906"
+        ],
+        "brand": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+        "expiry": 1797581202
+      },
+      "proof": {
+        "receipts": [
+          {
+            "step": "deploy",
+            "hash": "0xb3072993d0a2a0e80d51fba8be75ed512c1d20eb7e3a872e6c1d3f84feac1315",
+            "block": 25,
+            "status": 1
+          },
+          {
+            "step": "lock",
+            "hash": "0x5381c946e6216ae2d246697fe19478bf8567716bf847cbea4c041b2e6adbb9ad",
+            "block": 26,
+            "status": 1
+          },
+          {
+            "step": "sign 0",
+            "hash": "0x7bd0191e41f6cd2e53527bda1f72eed0d749b786a95969e07e5b8ed3384ed0cb",
+            "block": 27,
+            "status": 1
+          },
+          {
+            "step": "sign 2",
+            "hash": "0x1b10120dd3c60e6816ca077e563c1f1cb75641ad48e3585135d7c31bb7942428",
+            "block": 28,
+            "status": 1
+          },
+          {
+            "step": "expiry",
+            "hash": "0xe585fa96f64087b29ac3ed6df613c786f14f68233897da493368cf551285c2e3",
+            "block": 31,
+            "status": 1
+          }
+        ],
+        "valid": true,
+        "order": "0x0DCd1Bf9A1b36cE34237eEaFef220932846BCD82",
+        "at": 1797581203,
+        "mask": 5,
+        "hash": "0xde1d9310ba1981b6885d6605bd3f1486b93bebe752c706efa2df3a48245df2da",
+        "chain": "Local Hardhat • FHEVM mock"
+      }
+    }
+  ]
+}

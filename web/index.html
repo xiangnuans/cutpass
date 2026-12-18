@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CutPass — 逐光而行</title>
+    <link rel="icon" href="mark.svg" />
+    <link rel="stylesheet" href="app.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="frame bar">
+        <div class="logo"><img src="mark.svg" alt="" />CutPass</div>
+        <nav>
+          <button class="active" id="studio" data-i="工作台|Studio"></button
+          ><button id="history" data-i="交易记录|Receipts"></button>
+        </nav>
+        <div class="tools">
+          <button id="network"><i></i><span data-i="本地测试链|Local test chain"></span></button
+          ><button id="lang">EN</button><button id="help" aria-label="Help" data-icon="help"></button>
+        </div>
+      </div>
+    </header>
+    <main class="frame">
+      <div class="heading">
+        <div>
+          <div class="eyebrow">NORTHLINE FILMS　 /　 CUT 07</div>
+          <h1><span data-i="逐光而行|Afterglow"></span><em data-i="Afterglow|逐光而行"></em></h1>
+        </div>
+        <button id="reset" class="subtle" data-icon="plus">
+          <span data-i="新建授权单|New order"></span>
+        </button>
+      </div>
+      <div class="columns">
+        <div class="edit">
+          <div class="cinema" id="cinema">
+            <video
+              id="film"
+              src="afterglow.mp4"
+              preload="metadata"
+              poster="first.jpg"
+              playsinline
+            ></video>
+            <div id="watermark"><i></i><span data-i="授权预览|PREVIEW"></span></div>
+            <div id="art">
+              <div>AFTERGLOW</div>
+              <span>THE LAST LIGHT OF DAY</span>
+            </div>
+            <button id="bigPlay" aria-label="Play" data-icon="play"></button>
+            <div class="vcontrols">
+              <button id="play" aria-label="Play or pause" data-icon="play"></button>
+              <div id="clock">00:00 <span>/ 00:15</span></div>
+              <input
+                aria-label="Timeline"
+                type="range"
+                min="0"
+                step=".01"
+                max="15"
+                value="0"
+                id="seek"
+              /><button id="sound" data-icon="volume" aria-label="Mute"></button
+              ><button id="full" data-icon="full" aria-label="Fullscreen"></button>
+            </div>
+          </div>
+          <section class="timeline">
+            <div class="row">
+              <h2 data-i="素材与权利|Assets & rights"></h2>
+              <button class="small" id="terms" data-icon="file">
+                <span data-i="查看条款|View terms"></span>
+              </button>
+            </div>
+            <div id="lanes"></div>
+            <div id="tip"></div>
+          </section>
+        </div>
+        <aside><div id="panel"></div></aside>
+      </div>
+      <footer>
+        <span>CutPass　/　LOCAL FHEVM　·　01</span
+        ><button id="source" data-i="样片来源与使用说明|Footage & credits"></button>
+      </footer>
+    </main>
+    <dialog id="modal">
+      <div class="row">
+        <h2 id="modalTitle"></h2>
+        <button id="close" data-icon="x" aria-label="Close"></button>
+      </div>
+      <div id="detail"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

@@ -1,0 +1,64 @@
+{
+  "chain": 97,
+  "order": "0x373Dd6Ac6ee110394fD6D6C2f728B9465D348572",
+  "acl": "0x9Adac873Ae2f737AF011f0778305Cff0B220ac36",
+  "block": 149159847,
+  "columns": [
+    "duration",
+    "total",
+    "refund",
+    "footage",
+    "score",
+    "talent"
+  ],
+  "matrix": {
+    "brand": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    "footage": [
+      true,
+      false,
+      false,
+      true,
+      false,
+      false
+    ],
+    "score": [
+      true,
+      false,
+      false,
+      false,
+      true,
+      false
+    ],
+    "talent": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      true
+    ],
+    "media": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "zero address": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  }
+}

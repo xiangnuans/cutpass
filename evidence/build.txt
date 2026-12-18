@@ -1,0 +1,5 @@
+
+> cutpass@0.2.0 build
+> node scripts/compile.mjs
+
+BSC 97 0.8.28+commit.7893614a.Emscripten.clang 10375 bytes 0xad17150941707f47349f0f8ba77216544e3f61d2b6c2abad9a27b58cd85a72d7

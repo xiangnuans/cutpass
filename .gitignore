@@ -1,0 +1,17 @@
+node_modules/
+secrets/
+.env*
+.cache/
+cache/
+artifacts/
+fhevmTemp/
+build/
+*.log
+
+.DS_Store
+*.tmp
+*.pem
+*.key
+test-seed
+
+evidence/my-run.json

@@ -1,0 +1,50 @@
+{
+  "environment": "LOCAL Anvil BSC fork. No public transactions. No KMS decryption.",
+  "steps": [
+    {
+      "name": "deploy",
+      "localBlock": 149154442,
+      "gasUsed": "2830365",
+      "logs": 12
+    },
+    {
+      "name": "reserve",
+      "localBlock": 149154443,
+      "gasUsed": "652036",
+      "logs": 21
+    },
+    {
+      "name": "quote 0",
+      "localBlock": 149154444,
+      "gasUsed": "417406",
+      "logs": 7
+    },
+    {
+      "name": "quote 1",
+      "localBlock": 149154445,
+      "gasUsed": "417418",
+      "logs": 7
+    },
+    {
+      "name": "quote 2",
+      "localBlock": 149154446,
+      "gasUsed": "417406",
+      "logs": 7
+    },
+    {
+      "name": "settle",
+      "localBlock": 149154447,
+      "gasUsed": "1922912",
+      "logs": 89
+    },
+    {
+      "name": "share",
+      "localBlock": 149154448,
+      "gasUsed": "78684",
+      "logs": 1
+    }
+  ],
+  "block": 149154441,
+  "code": "0xe7808fdf12f5902a8ba86372248c27dc08d1d06800d5d0a16fa81e94ed697a71",
+  "handles": 6
+}

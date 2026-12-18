@@ -1,0 +1,5 @@
+{"chain":97,"block":149150018,"deployer":"0x34309aE09B20002D318939f658a0fc9B229d6466","tBNB":"0.0","prospectiveContract":"0x373Dd6Ac6ee110394fD6D6C2f728B9465D348572","aclContractAddress":true,"kmsContractAddress":true,"inputVerifierContractAddress":true}
+{"mode":"input only - no broadcast","role":"brand","handles":1,"proofBytes":230,"proofDigest":"0xcf18251ef222e3699b98834e9688af2d32c7c0a278aa204200d846f68d0d1c00"}
+{"mode":"input only - no broadcast","role":"footage","handles":2,"proofBytes":262,"proofDigest":"0xe092b0afb66289eaab3564c33d71724fe04006bdc84d7ec2c8fdf7538b7208f0"}
+{"mode":"input only - no broadcast","role":"music","handles":2,"proofBytes":262,"proofDigest":"0x2af0f2a24425765032a049596344a5d58ae50338a90f6c630ac774050be86e5a"}
+{"mode":"input only - no broadcast","role":"talent","handles":2,"proofBytes":262,"proofDigest":"0x3166eb175d4e59ce6ccea032d7eaca7d30aa679e80559e0df2b6f72f38fdb84d"}

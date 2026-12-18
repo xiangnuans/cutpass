@@ -1,0 +1,35 @@
+
+> cutpass@0.2.0 test
+> node scripts/compile.mjs && hardhat test
+
+BSC 97 0.8.28+commit.7893614a.Emscripten.clang 10375 bytes 0xad17150941707f47349f0f8ba77216544e3f61d2b6c2abad9a27b58cd85a72d7
+
+
+  Public evidence checks
+    ✔ checks contract, signer and calldata without decrypting fees for cap 939 (181ms)
+    ✔ checks contract, signer and calldata without decrypting fees for cap 1400 (120ms)
+
+  CutPass • encrypted orders on local FHEVM mock
+    ✔ cap 939 -> 0 days, real ERC7984 balance changes and conservation (351ms)
+    ✔ cap 940 -> 30 days, real ERC7984 balance changes and conservation (562ms)
+    ✔ cap 1000 -> 30 days, real ERC7984 balance changes and conservation (350ms)
+    ✔ cap 1319 -> 30 days, real ERC7984 balance changes and conservation (276ms)
+    ✔ cap 1320 -> 90 days, real ERC7984 balance changes and conservation (156ms)
+    ✔ cap 1400 -> 90 days, real ERC7984 balance changes and conservation (175ms)
+    ✔ binds creator, proof, asset/terms and slot; one quote only (48ms)
+    ✔ missing signatures, no premature withdrawal; expiry returns full reserve once (59ms)
+    ✔ blocks other-party reads and grants only the tier to the viewer (78ms)
+    ✔ uint32 maximums cannot wrap a sum or exceed collateral (76ms)
+    ✔ rejects duplicate participants
+
+  Browser protocol
+    ✔ produces identical terms in live and local flows
+    ✔ distinguishes term, film, region and expiry
+    ✔ validates the BSC runtime outside the immutable slots
+    ✔ conserves the reserve across 16,008 combinations of cap and consent
+
+  Studio receipt API
+    ✔ settles a cut, checks four balances, agency tier and stranger denial (169ms)
+
+
+  18 passing (3s)

@@ -1,0 +1,33 @@
+{
+  "name": "cutpass",
+  "private": true,
+  "version": "0.2.0",
+  "scripts": {
+    "test": "node scripts/compile.mjs && hardhat test",
+    "build": "node scripts/compile.mjs",
+    "start": "node scripts/server.cjs",
+    "bsc": "node scripts/bsc.mjs",
+    "check": "node scripts/check-studio.mjs",
+    "site": "node scripts/site.mjs"
+  },
+  "dependencies": {
+    "@fhevm/hardhat-plugin": "0.4.2",
+    "@fhevm/mock-utils": "0.4.2",
+    "@fhevm/solidity": "0.11.1",
+    "@nomicfoundation/hardhat-ethers": "3.1.3",
+    "@openzeppelin/confidential-contracts": "0.5.3",
+    "@openzeppelin/contracts": "5.6.1",
+    "@openzeppelin/contracts-upgradeable": "5.6.1",
+    "@zama-fhe/relayer-sdk": "0.4.1",
+    "@zama-fhe/sdk": "3.9.2",
+    "bsc-fhe": "npm:@fhevm/solidity@0.14.9",
+    "encrypted-types": "0.0.4",
+    "ethers": "6.16.0",
+    "hardhat": "2.30.0",
+    "solc": "0.8.28",
+    "viem": "2.58.14"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
