@@ -1,0 +1,114 @@
+{
+  "network": 97,
+  "contract": "0x373Dd6Ac6ee110394fD6D6C2f728B9465D348572",
+  "terms": {
+    "version": 1,
+    "film": "Afterglow • CUT 07",
+    "sha256": "0x1f3121dde371c0907fe5d7a73d97ae6dc07f2ced367d55397399f7f21279693f",
+    "territory": "Japan",
+    "platform": "Instagram Reels",
+    "usage": "Paid social, no edits, non-exclusive",
+    "tiersInDays": [
+      90,
+      30
+    ],
+    "validFrom": "settlement timestamp UTC",
+    "asset": "cCUT TEST ONLY",
+    "roles": [
+      "Picture",
+      "Score",
+      "Talent"
+    ],
+    "team": [
+      "0x0B26009eB7637b0e179c73580fC1B88f0DBF20f6",
+      "0x73E78f169ccD340833885a4C50806794cCf01D40",
+      "0x70172d4A11B9D6bA1AAAf7d3Ea4D7802e35D688A"
+    ],
+    "brand": "0x34309aE09B20002D318939f658a0fc9B229d6466",
+    "expiry": 1797667916
+  },
+  "hash": "0x0fd22b1a2df85a1a2f5753603abe5ecab149a096571e81b63d7ce14deaaa974b",
+  "receipts": [
+    {
+      "step": "deploy",
+      "hash": "0x45e1093f915a074ad9af9ffd1256f18a5d2439e49174dca600a5d1f5248efabc",
+      "block": 149159472,
+      "gasUsed": "2830353",
+      "url": "https://testnet.bscscan.com/tx/0x45e1093f915a074ad9af9ffd1256f18a5d2439e49174dca600a5d1f5248efabc"
+    },
+    {
+      "step": "reserve",
+      "hash": "0xf5dd8e6f28f4a82eefb6ccb39858b147771b9aaa212b694c5dd2967d6513d9bc",
+      "block": 149159545,
+      "gasUsed": "652048",
+      "url": "https://testnet.bscscan.com/tx/0xf5dd8e6f28f4a82eefb6ccb39858b147771b9aaa212b694c5dd2967d6513d9bc"
+    },
+    {
+      "step": "test gas 0",
+      "hash": "0x25f73948a3cdeea63c529e826c1dd33c1b554d831c31ec92295c9d5de58d19a2",
+      "block": 149159583,
+      "gasUsed": "21000",
+      "url": "https://testnet.bscscan.com/tx/0x25f73948a3cdeea63c529e826c1dd33c1b554d831c31ec92295c9d5de58d19a2"
+    },
+    {
+      "step": "sign 0",
+      "hash": "0x8e41f0b2f446cd11ed6c3dd7efa9e4d994a5268d28b4f3afdb83658c0becc85f",
+      "block": 149159592,
+      "gasUsed": "417394",
+      "url": "https://testnet.bscscan.com/tx/0x8e41f0b2f446cd11ed6c3dd7efa9e4d994a5268d28b4f3afdb83658c0becc85f"
+    },
+    {
+      "step": "test gas 1",
+      "hash": "0x53aa8cb7ea5a0d6331b70acf3daef47c21bc8b0920f957f1dde8b867c582accf",
+      "block": 149159638,
+      "gasUsed": "21000",
+      "url": "https://testnet.bscscan.com/tx/0x53aa8cb7ea5a0d6331b70acf3daef47c21bc8b0920f957f1dde8b867c582accf"
+    },
+    {
+      "step": "sign 1",
+      "hash": "0x4dc9377fc299729bdd26e00cffcad8436ed66cd17c2eda2af8083bccf1b0be37",
+      "block": 149159652,
+      "gasUsed": "417406",
+      "url": "https://testnet.bscscan.com/tx/0x4dc9377fc299729bdd26e00cffcad8436ed66cd17c2eda2af8083bccf1b0be37"
+    },
+    {
+      "step": "test gas 2",
+      "hash": "0x043fd51e7c5f10db9b7a45cc0ad7f4675a038e83a8e9bd871c3ba27bffd16e0f",
+      "block": 149159691,
+      "gasUsed": "21000",
+      "url": "https://testnet.bscscan.com/tx/0x043fd51e7c5f10db9b7a45cc0ad7f4675a038e83a8e9bd871c3ba27bffd16e0f"
+    },
+    {
+      "step": "sign 2",
+      "hash": "0x6822c526ce3df82f1a8c40c93b4e1cf329145808f4458b8cf201ceabd60858c5",
+      "block": 149159695,
+      "gasUsed": "417418",
+      "url": "https://testnet.bscscan.com/tx/0x6822c526ce3df82f1a8c40c93b4e1cf329145808f4458b8cf201ceabd60858c5"
+    },
+    {
+      "step": "settle",
+      "hash": "0xe83026ac140b61b9420149e29fe979f62cb97ee964046e0f0b0ebc96832d3d1b",
+      "block": 149159709,
+      "gasUsed": "1922912",
+      "url": "https://testnet.bscscan.com/tx/0xe83026ac140b61b9420149e29fe979f62cb97ee964046e0f0b0ebc96832d3d1b"
+    },
+    {
+      "step": "share tier",
+      "hash": "0x022677a7debd0ab867e76099ae08a70cfe85097c3a144e707280baf8738b6fbe",
+      "block": 149159776,
+      "gasUsed": "78684",
+      "url": "https://testnet.bscscan.com/tx/0x022677a7debd0ab867e76099ae08a70cfe85097c3a144e707280baf8738b6fbe"
+    }
+  ],
+  "verified": {
+    "days": 30,
+    "total": 940,
+    "refund": 1060,
+    "payouts": [
+      420,
+      300,
+      220
+    ],
+    "fixture": "synthetic values released by test actors only"
+  }
+}
