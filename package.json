@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.2.0",
   "scripts": {
-    "test": "node scripts/compile.mjs && hardhat test",
+    "test": "node scripts/compile.mjs && hardhat compile && hardhat test --no-compile",
     "build": "node scripts/compile.mjs",
     "start": "node scripts/server.cjs",
     "bsc": "node scripts/bsc.mjs",
